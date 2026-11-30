@@ -1,5 +1,11 @@
 # Change Log
 
+## 11.0.27
+
+### Patch Changes
+
+- [#7579](https://github.com/cultureamp/kaizen-design-system/pull/7579) [`d5a3676`](https://github.com/cultureamp/kaizen-design-system/commit/d5a367607e6aca36b556120ddcae061ca3b5f79a) - chore: dependencies update
+
 ## 11.0.26
 
 ### Patch Changes
