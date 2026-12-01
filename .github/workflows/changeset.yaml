@@ -26,10 +26,6 @@ jobs:
     steps:
       - uses: actions/checkout@v7
       - uses: ./.github/actions/setup
-      - name: Upgrade npm for OIDC trusted publishing
-        run: |
-          npm install -g npm@latest
-          npm --version
       - name: Create Release Pull Request or Publish to npm
         uses: changesets/action@v1
         id: changesets
