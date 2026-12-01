@@ -8,20 +8,26 @@ on:
         required: true
         type: string
 
+permissions: {}
+
 jobs:
   release:
     runs-on: ubuntu-latest
     timeout-minutes: 10
+    permissions:
+      contents: write
+      packages: read
+      id-token: write
     env:
       GITHUB_TOKEN: ${{ github.token }}
-      NPM_TOKEN: ${{ secrets.NPM_TOKEN }}
       LABEL: ${{ github.event.inputs.label }}
     steps:
       - uses: actions/checkout@v7
       - uses: ./.github/actions/setup
-      - name: Set npm token
+      - name: Upgrade npm for OIDC trusted publishing
         run: |
-          npm config set "//registry.npmjs.org/:_authToken" "$NPM_TOKEN"
+          npm install -g npm@latest
+          npm --version
       - name: Create canary release and publish to npm
         id: changesets
         run: |
