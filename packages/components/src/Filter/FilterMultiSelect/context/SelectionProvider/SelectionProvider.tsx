@@ -73,6 +73,9 @@ export const SelectionProvider = (props: SelectionProviderProps): JSX.Element =>
     {
       ...menuProps,
       ...otherProps,
+      // AriaMenuOptions['onAction'] has an incompatible signature with AriaListBoxOptions,
+      // and useMenuTrigger never sets it, so explicitly clear it
+      onAction: undefined,
       disallowEmptySelection: true, // stop escape key from clearing selection
     },
     state,
