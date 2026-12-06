@@ -52,11 +52,11 @@
     "lodash.flatmap": "^4.5.0",
     "object-to-css-variables": "^0.2.1",
     "postcss": "^8.5.34",
-    "prettier": "^3.10.1",
+    "prettier": "^3.10.2",
     "react": "^19.3.1",
     "react-highlight": "^0.15.0",
     "react-map-interaction": "^2.1.0",
-    "rollup": "^4.68.9",
+    "rollup": "^4.70.0",
     "tslib": "^2.9.1",
     "tsx": "^4.23.15"
   },
