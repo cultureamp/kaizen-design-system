@@ -1,0 +1,16 @@
+@layer kz-components {
+  .backLinkRow {
+    display: flex;
+    padding-block-start: var(--spacing-20);
+  }
+
+  .backLink {
+    display: inline-flex;
+    align-items: center;
+    min-height: var(--spacing-24);
+  }
+
+  .text {
+    border-bottom: var(--spacing-1) solid currentcolor;
+  }
+}

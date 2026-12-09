@@ -8,6 +8,7 @@ import { Icon } from '~components/Icon'
 import { Select } from '~components/Select'
 import { Tag } from '~components/Tag'
 import { useMediaQueries } from '~components/utils/useMediaQueries'
+import { BackLink } from './subcomponents/BackLink'
 import { MainActions } from './subcomponents/MainActions'
 import { SecondaryActions } from './subcomponents/SecondaryActions'
 import {
@@ -235,6 +236,7 @@ export const TitleBlock = ({
   title,
   variant,
   breadcrumb,
+  backLink,
   avatar,
   subtitle,
   sectionTitle,
@@ -259,6 +261,7 @@ export const TitleBlock = ({
   sectionTitleDescriptionAutomationId = 'TitleBlock__SectionTitleDescription',
   breadcrumbAutomationId = 'TitleBlock__Breadcrumb',
   breadcrumbTextAutomationId = 'TitleBlock__BreadcrumbText',
+  backLinkAutomationId = 'TitleBlock__BackLink',
 }: TitleBlockProps): JSX.Element => {
   const hasNavigationTabs = navigationTabs && navigationTabs.length > 0
   const collapseNavigationArea =
@@ -288,10 +291,18 @@ export const TitleBlock = ({
             subtitle.length >= 18 &&
             styles.hasLongSubtitle,
           hasNavigationTabs && styles.hasNavigationTabs,
+          Boolean(backLink) && styles.hasBackLink,
         )}
       >
         <div className={styles.titleRow}>
           <div className={styles.titleRowInner}>
+            {backLink && (
+              <BackLink
+                backLink={backLink}
+                reversed={isReversed(variant)}
+                automationId={backLinkAutomationId}
+              />
+            )}
             <div className={styles.titleRowInnerContent}>
               <div className={styles.titleAndAdjacent}>
                 {breadcrumb && (
