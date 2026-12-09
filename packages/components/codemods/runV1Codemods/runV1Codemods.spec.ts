@@ -1,6 +1,6 @@
 import fs from 'fs'
+import path from 'node:path'
 import os from 'os'
-import path from 'path'
 import { vi } from 'vitest'
 
 import { runV1Codemods } from './runV1Codemods'
