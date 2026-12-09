@@ -10,7 +10,11 @@ type BackLinkProps = {
   automationId: string
 }
 
-export const BackLink = ({ backLink, reversed, automationId }: BackLinkProps): JSX.Element | null =>
+export const BackLink = ({
+  backLink,
+  reversed,
+  automationId,
+}: BackLinkProps): JSX.Element | null =>
   backLink ? (
     <div className={styles.backLinkRow}>
       <Link

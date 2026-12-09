@@ -30,7 +30,7 @@ export type TitleBlockProps = {
    * from `react-aria-components`, as with `Link`.
    */
   backLink?: TitleBlockBackLinkType
-  avatar?:JSX.Element | TitleBlockAvatarProps
+  avatar?: JSX.Element | TitleBlockAvatarProps
   subtitle?: React.ReactNode
   sectionTitle?: string
   sectionTitleDescription?: string
