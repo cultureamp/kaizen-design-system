@@ -1,5 +1,5 @@
 import fs from 'fs'
-import path from 'path'
+import path from 'node:path'
 import ts from 'typescript'
 import { createEncodedSourceFile } from './createEncodedSourceFile'
 import { transformSource } from './transformSource'
