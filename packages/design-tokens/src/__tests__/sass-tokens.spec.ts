@@ -1,5 +1,5 @@
 import fs from 'fs'
-import path from 'path'
+import path from 'node:path'
 import PostCSS, { type Declaration } from 'postcss'
 import { heartColorNamePattern } from '../lib/__tests__/mocks'
 
