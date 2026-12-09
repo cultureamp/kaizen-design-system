@@ -2,6 +2,8 @@
   .backLinkRow {
     display: flex;
     padding-block-start: var(--spacing-20);
+    /* The title row below pads 20px on top; the design gap to it is 12px. */
+    margin-block-end: calc(var(--spacing-12) - var(--spacing-20));
   }
 
   .backLink {

@@ -291,18 +291,15 @@ export const TitleBlock = ({
             subtitle.length >= 18 &&
             styles.hasLongSubtitle,
           hasNavigationTabs && styles.hasNavigationTabs,
-          Boolean(backLink) && styles.hasBackLink,
         )}
       >
         <div className={styles.titleRow}>
           <div className={styles.titleRowInner}>
-            {backLink && (
-              <BackLink
-                backLink={backLink}
-                reversed={isReversed(variant)}
-                automationId={backLinkAutomationId}
-              />
-            )}
+            <BackLink
+              backLink={backLink}
+              reversed={isReversed(variant)}
+              automationId={backLinkAutomationId}
+            />
             <div className={styles.titleRowInnerContent}>
               <div className={styles.titleAndAdjacent}>
                 {breadcrumb && (

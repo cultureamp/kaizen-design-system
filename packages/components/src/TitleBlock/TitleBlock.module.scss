@@ -191,10 +191,6 @@
     }
   }
 
-  .hasBackLink .titleRowInnerContent {
-    padding-block-start: $title-block-gap-default;
-  }
-
   .title {
     align-items: center;
     min-width: 0; // this is an important trick to prevent flexbox items from overflowing

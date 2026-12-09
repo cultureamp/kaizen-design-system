@@ -633,10 +633,8 @@ export const WithBackLink: Story = {
     const canvas = within(canvasElement)
     const backLink = canvas.getByRole('link', { name: 'Your goals' })
     await expect(backLink).toHaveAttribute('href', '#')
-    await expect(
-      backLink.compareDocumentPosition(canvas.getByRole('heading', { level: 1 })) &
-        Node.DOCUMENT_POSITION_FOLLOWING,
-    ).toBeTruthy()
+    const heading = canvas.getByRole('heading', { level: 1 })
+    await expect(backLink.compareDocumentPosition(heading)).toBe(Node.DOCUMENT_POSITION_FOLLOWING)
   },
 }
 
@@ -684,12 +682,8 @@ export const StickerSheetBackLink: Story = {
   ),
   play: ({ canvasElement }) => {
     const canvas = within(canvasElement)
-    canvas
-      .getByTestId('TitleBlock__BackLink--hover')
-      .setAttribute('data-hovered', 'true')
-    canvas
-      .getByTestId('TitleBlock__BackLink--focus')
-      .setAttribute('data-focus-visible', 'true')
+    canvas.getByTestId('TitleBlock__BackLink--hover').setAttribute('data-hovered', 'true')
+    canvas.getByTestId('TitleBlock__BackLink--focus').setAttribute('data-focus-visible', 'true')
   },
 }
 
