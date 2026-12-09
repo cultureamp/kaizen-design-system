@@ -25,6 +25,7 @@ import * as TitleBlockStories from './TitleBlock.stories'
   of={TitleBlockStories.LightVariant}
   include={[
     'avatar',
+    'backLink',
     //TODO: note as depreication per https://cultureamp.atlassian.net/browse/KZN-4538
     'breadcrumb',
     'defaultAction',
@@ -56,6 +57,18 @@ for the full guidance.
 
 If you're rendering `NavigationTab`s alongside the TitleBlock, set the same
 `variant` on each tab. Tabs don't inherit from the TitleBlock.
+
+### backLink
+
+```
+backLink?: { text: string; href: string }
+```
+
+Renders a link on its own row above the title. The text names the page it goes
+to (for example "Your goals"), never a bare "Back". Client-side routing follows
+the `RouterProvider` from `react-aria-components`, the same as `Link`.
+
+<Canvas of={TitleBlockStories.WithBackLink} />
 
 ### primaryAction
 

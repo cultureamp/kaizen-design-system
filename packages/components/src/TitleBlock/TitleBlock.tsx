@@ -7,7 +7,9 @@ import { Heading } from '~components/Heading'
 import { Icon } from '~components/Icon'
 import { Select } from '~components/Select'
 import { Tag } from '~components/Tag'
+import { ReversedColors } from '~components/utils'
 import { useMediaQueries } from '~components/utils/useMediaQueries'
+import { BackLink } from './subcomponents/BackLink'
 import { MainActions } from './subcomponents/MainActions'
 import { SecondaryActions } from './subcomponents/SecondaryActions'
 import {
@@ -235,6 +237,7 @@ export const TitleBlock = ({
   title,
   variant,
   breadcrumb,
+  backLink,
   avatar,
   subtitle,
   sectionTitle,
@@ -259,6 +262,7 @@ export const TitleBlock = ({
   sectionTitleDescriptionAutomationId = 'TitleBlock__SectionTitleDescription',
   breadcrumbAutomationId = 'TitleBlock__Breadcrumb',
   breadcrumbTextAutomationId = 'TitleBlock__BreadcrumbText',
+  backLinkAutomationId = 'TitleBlock__BackLink',
 }: TitleBlockProps): JSX.Element => {
   const hasNavigationTabs = navigationTabs && navigationTabs.length > 0
   const collapseNavigationArea =
@@ -292,6 +296,13 @@ export const TitleBlock = ({
       >
         <div className={styles.titleRow}>
           <div className={styles.titleRowInner}>
+            <ReversedColors isReversed={isReversed(variant)}>
+              <BackLink
+                backLink={backLink}
+                hasHamburger={!!handleHamburgerClick}
+                automationId={backLinkAutomationId}
+              />
+            </ReversedColors>
             <div className={styles.titleRowInnerContent}>
               <div className={styles.titleAndAdjacent}>
                 {breadcrumb && (
