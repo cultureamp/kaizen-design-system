@@ -667,6 +667,15 @@ export const StickerSheetBackLink: Story = {
           collapseNavigationAreaWhenPossible
         />
       </StickerSheet.Row>
+      <StickerSheet.Row header="With hamburger">
+        <TitleBlock
+          title="Increase team engagement"
+          variant="light"
+          backLink={{ text: 'Your goals', href: '#' }}
+          handleHamburgerClick={() => undefined}
+          collapseNavigationAreaWhenPossible
+        />
+      </StickerSheet.Row>
       {(['hover', 'focus'] as const).map((state) => (
         <StickerSheet.Row key={state} header={state}>
           <TitleBlock

@@ -7,6 +7,7 @@ import { Heading } from '~components/Heading'
 import { Icon } from '~components/Icon'
 import { Select } from '~components/Select'
 import { Tag } from '~components/Tag'
+import { ReversedColors } from '~components/utils'
 import { useMediaQueries } from '~components/utils/useMediaQueries'
 import { BackLink } from './subcomponents/BackLink'
 import { MainActions } from './subcomponents/MainActions'
@@ -295,11 +296,13 @@ export const TitleBlock = ({
       >
         <div className={styles.titleRow}>
           <div className={styles.titleRowInner}>
-            <BackLink
-              backLink={backLink}
-              reversed={isReversed(variant)}
-              automationId={backLinkAutomationId}
-            />
+            <ReversedColors isReversed={isReversed(variant)}>
+              <BackLink
+                backLink={backLink}
+                hasHamburger={!!handleHamburgerClick}
+                automationId={backLinkAutomationId}
+              />
+            </ReversedColors>
             <div className={styles.titleRowInnerContent}>
               <div className={styles.titleAndAdjacent}>
                 {breadcrumb && (

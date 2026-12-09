@@ -1,25 +1,31 @@
 import React from 'react'
 import { Icon } from '~components/Icon'
 import { Link } from '~components/Link'
+import { useReversedColors } from '~components/utils'
+import { mergeClassNames } from '~components/utils/mergeClassNames'
 import { type TitleBlockBackLinkType } from '../types'
 import styles from './BackLink.module.css'
 
 type BackLinkProps = {
   backLink: TitleBlockBackLinkType | undefined
-  reversed: boolean
+  hasHamburger: boolean
   automationId: string
 }
 
 export const BackLink = ({
   backLink,
-  reversed,
+  hasHamburger,
   automationId,
-}: BackLinkProps): JSX.Element | null =>
-  backLink ? (
-    <div className={styles.backLinkRow}>
+}: BackLinkProps): JSX.Element | null => {
+  const isReversed = useReversedColors()
+
+  if (!backLink) return null
+
+  return (
+    <div className={mergeClassNames(styles.backLinkRow, hasHamburger && styles.hasHamburger)}>
       <Link
         href={backLink.href}
-        variant={reversed ? 'white' : 'secondary'}
+        variant={isReversed ? 'white' : 'secondary'}
         size="extra-small"
         icon={<Icon name="arrow_back" isPresentational shouldMirrorInRTL />}
         iconPosition="start"
@@ -31,4 +37,5 @@ export const BackLink = ({
         <span className={styles.text}>{backLink.text}</span>
       </Link>
     </div>
-  ) : null
+  )
+}

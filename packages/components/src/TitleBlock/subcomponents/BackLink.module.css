@@ -7,6 +7,13 @@
     margin-block-end: calc(var(--spacing-12) - var(--spacing-20));
   }
 
+  /* Lines the link up with the hamburger icon and the row below the separator. */
+  @media (width < 1080px) {
+    .hasHamburger {
+      padding-inline-start: var(--spacing-12);
+    }
+  }
+
   .backLink {
     display: inline-flex;
     align-items: center;
