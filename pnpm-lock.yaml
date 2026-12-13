@@ -482,8 +482,8 @@ importers:
         specifier: ^4.0.9
         version: 4.0.9(postcss@8.5.34)
       query-string:
-        specifier: ^10.0.0
-        version: 10.0.0
+        specifier: ^10.0.1
+        version: 10.0.1
       react:
         specifier: ^19.3.1
         version: 19.3.1
@@ -9200,8 +9200,8 @@ packages:
   quansync@0.2.11:
     resolution: {integrity: sha512-AifT7QEbW9Nri4tAwR5M/uzpBuqfZf+zwaEM/QkzEjj7NBuFD2rBuy0K3dE+8wltbezDV7JMA0WfnCPYRSYbXA==}
 
-  query-string@10.0.0:
-    resolution: {integrity: sha512-QYodx/Ywk8lCcOmsyupXVN91yWPAdjq0xVqE2FE2BHFYnma71C8txR8JCBptjzoUpkfAK7Qjua9VjYRTru4LYg==}
+  query-string@10.0.1:
+    resolution: {integrity: sha512-DomU7H6OZqUL42OM7JgUAqeO6Mti6RkjukP0i2Q0Zq9n34QQoNiL+Whpzm/s3GXfCBkuXTFlvzczWMvhbeSdpw==}
     engines: {node: '>=22'}
 
   query-string@9.5.1:
@@ -21306,7 +21306,7 @@ snapshots:
 
   quansync@0.2.11: {}
 
-  query-string@10.0.0:
+  query-string@10.0.1:
     dependencies:
       filter-obj: 6.1.0
       split-on-first: 4.0.0
