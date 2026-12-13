@@ -69,9 +69,12 @@ export const SelectionProvider = (props: SelectionProviderProps): JSX.Element =>
 
   // Get A11y attributes and events for the listbox
   const ref = React.createRef<HTMLUListElement>()
+  // useMenuTrigger never populates `onAction`, and its menu signature
+  // (key, value) is incompatible with the listbox `onAction` (key) type
+  const { onAction: _onAction, ...menuListBoxProps } = menuProps ?? {}
   const { listBoxProps, labelProps } = useListBox(
     {
-      ...menuProps,
+      ...menuListBoxProps,
       ...otherProps,
       disallowEmptySelection: true, // stop escape key from clearing selection
     },
