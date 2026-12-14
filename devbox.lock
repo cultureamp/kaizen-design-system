@@ -5,10 +5,10 @@
       "last_modified": "2026-03-14T16:50:54Z",
       "resolved": "github:NixOS/nixpkgs/e80236013dc8b77aa49ca90e7a12d86f5d8d64c9?lastModified=1773507054"
     },
-    "nodejs@24.22.3": {
-      "last_modified": "2026-11-29T13:33:18Z",
+    "nodejs@24": {
+      "last_modified": "2026-12-11T21:24:11Z",
       "plugin_version": "0.0.6",
-      "resolved": "github:NixOS/nixpkgs/d9479961b0aad699cf4ab2f6b5b4d8751dabeaea#nodejs",
+      "resolved": "github:NixOS/nixpkgs/5845f98838c97f955775009bea141c8e442b692c#nodejs",
       "source": "devbox-search",
       "version": "24.22.3",
       "systems": {
