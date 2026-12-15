@@ -5,7 +5,8 @@
   "homepage": "https://github.com/cultureamp/kaizen-design-system/tree/main/packages/design-tokens",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/cultureamp/kaizen-design-system.git"
+    "url": "git+https://github.com/cultureamp/kaizen-design-system.git",
+    "directory": "packages/design-tokens"
   },
   "bugs": {
     "url": "https://github.com/cultureamp/kaizen-design-system/issues"
