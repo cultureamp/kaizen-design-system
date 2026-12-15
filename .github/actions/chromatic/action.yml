@@ -1,0 +1,32 @@
+name: Build and publish Storybook to Chromatic
+description: Builds Storybook for Chromatic and publishes snapshots
+
+inputs:
+  projectToken:
+    required: true
+    description: Chromatic project token
+
+outputs:
+  storybookUrl:
+    description: The published Storybook URL from Chromatic
+    value: ${{ steps.publishChromatic.outputs.storybookUrl }}
+
+runs:
+  using: composite
+  steps:
+    - name: Build Storybook for Chromatic
+      # We want both stories and docs for the branch preview
+      shell: bash
+      run: pnpm turbo build:chromatic --filter=@docs/storybook
+    - id: publishChromatic
+      name: Publish to Chromatic
+      uses: chromaui/action@v11
+      with:
+        token: ${{ github.token }}
+        projectToken: ${{ inputs.projectToken }}
+        storybookBuildDir: './docs/storybook-static'
+        storybookBaseDir: './docs'
+        onlyChanged: '!(main)'
+        externals: |
+          **/!(*.module).scss
+          **/!(*.module).css
