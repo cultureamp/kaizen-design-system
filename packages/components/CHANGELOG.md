@@ -1,5 +1,13 @@
 # Change Log
 
+## 3.3.28
+
+### Patch Changes
+
+- [#7675](https://github.com/cultureamp/kaizen-design-system/pull/7675) [`a776e30`](https://github.com/cultureamp/kaizen-design-system/commit/a776e30fd0673d68591ed04ee80dfe9a6f78dd8e) - chore: add repository.directory metadata for npm provenance
+
+- [#7612](https://github.com/cultureamp/kaizen-design-system/pull/7612) [`ef3df13`](https://github.com/cultureamp/kaizen-design-system/commit/ef3df13a401e3405cf5a5892184ad689150d055a) - fix(Collapsible): stop closed sections adding page height from absolutely positioned children
+
 ## 3.3.27
 
 ### Patch Changes

@@ -1,5 +1,11 @@
 # Change Log
 
+## 11.0.28
+
+### Patch Changes
+
+- [#7675](https://github.com/cultureamp/kaizen-design-system/pull/7675) [`a776e30`](https://github.com/cultureamp/kaizen-design-system/commit/a776e30fd0673d68591ed04ee80dfe9a6f78dd8e) - chore: add repository.directory metadata for npm provenance
+
 ## 11.0.27
 
 ### Patch Changes
