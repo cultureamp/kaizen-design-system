@@ -1,5 +1,6 @@
 {
   $schema: "https://docs.renovatebot.com/renovate-schema.json",
+  extends: ["github>cultureamp/renovate-presets:all.json5#v1.29"],
   updatePinnedDependencies: false,
   ignoreDeps: [
     // We can't always stick to latest due to infra and compatibility with other plugins
