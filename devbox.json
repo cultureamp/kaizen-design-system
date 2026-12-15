@@ -1,13 +1,13 @@
 {
   "$schema": "https://raw.githubusercontent.com/jetify-com/devbox/main/.schema/devbox.schema.json",
-  "packages": ["nodejs@22.23.4"],
+  "packages": ["nodejs@22.23.4", "prek@0.5.11", "trufflehog@3.100.0"],
   "env": {
     "DEVBOX_COREPACK_ENABLED": "1",
     "STORYBOOK_PORT": "6006"
   },
   "shell": {
     "scripts": {
-      "setup": ["pnpm install"],
+      "setup": ["pnpm install", "prek install"],
       "verify": ["pnpm turbo run build lint:ts test //#lint:eslint //#lint:format //#lint:styles"],
       "check": ["pnpm turbo run lint:ts //#lint:eslint //#lint:format //#lint:styles"]
     }
