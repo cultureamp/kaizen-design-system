@@ -6,24 +6,28 @@ on:
       - 'main'
       - 'release/**' # Support release branches
 
+permissions: {}
+
 jobs:
   version:
     runs-on: ubuntu-latest
     timeout-minutes: 10
+    permissions:
+      contents: write
+      pull-requests: write
+      packages: read
+      id-token: write
     outputs:
       hasChangesets: ${{ steps.changesets.outputs.hasChangesets }}
       hasPublished: ${{ steps.changesets.outputs.published }}
       publishedPackages: ${{ steps.changesets.outputs.publishedPackages }}
     env:
       GITHUB_TOKEN: ${{ github.token }}
-      NPM_TOKEN: ${{ secrets.NPM_TOKEN }}
     steps:
       - uses: actions/checkout@v7
       - uses: ./.github/actions/setup
       - name: Create Release Pull Request or Publish to npm
-        run: |
-          npm config set "//registry.npmjs.org/:_authToken" "$NPM_TOKEN"
-      - uses: changesets/action@v1
+        uses: changesets/action@v1
         id: changesets
         with:
           title: 'Changeset: Version packages'
