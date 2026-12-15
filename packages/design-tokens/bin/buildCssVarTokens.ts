@@ -1,5 +1,5 @@
 import fs from 'fs'
-import path from 'path'
+import path from 'node:path'
 import { toCustomPropertiesString } from 'object-to-css-variables'
 import { format } from 'prettier'
 import { tokens } from '../src/js'
