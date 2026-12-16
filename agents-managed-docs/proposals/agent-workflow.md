@@ -146,11 +146,11 @@ This makes `pnpm turbo run test` non-interactive by default. The existing root `
 
 ### What is CI-only
 
-| Gate                    | Reason                                                              |
-| ----------------------- | ------------------------------------------------------------------- |
-| `test-storybook`        | Playwright 3-shard run; too heavy for agent inner loop              |
-| Chromatic visual review | Requires human approval in Chromatic UI                             |
-| npm publish             | Requires `NPM_TOKEN` secret; handled post-merge by changeset action |
+| Gate                    | Reason                                                               |
+| ----------------------- | -------------------------------------------------------------------- |
+| `test-storybook`        | Playwright 3-shard run; too heavy for agent inner loop               |
+| Chromatic visual review | Requires human approval in Chromatic UI                              |
+| npm publish             | Uses OIDC trusted publishing; handled post-merge by changeset action |
 
 ---
 

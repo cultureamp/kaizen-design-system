@@ -1,6 +1,6 @@
 {
   "name": "@kaizen/components",
-  "version": "3.3.27",
+  "version": "3.3.28",
   "description": "Kaizen component library",
   "author": "Geoffrey Chong <geoff.chong@cultureamp.com>",
   "homepage": "https://cultureamp.design",
@@ -10,7 +10,8 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/cultureamp/kaizen-design-system.git"
+    "url": "git+https://github.com/cultureamp/kaizen-design-system.git",
+    "directory": "packages/components"
   },
   "files": [
     "bin",
