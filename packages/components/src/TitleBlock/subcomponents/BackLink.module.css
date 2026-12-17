@@ -1,0 +1,27 @@
+@layer kz-components {
+  .backLinkRow {
+    display: flex;
+    padding-block-start: var(--spacing-20);
+
+    /* The title row below pads 20px on top; the design gap to it is 12px. */
+    margin-block-end: calc(var(--spacing-12) - var(--spacing-20));
+  }
+
+  /* Lines the link up with the hamburger icon and the row below the separator. */
+  @media (width < 1080px) {
+    .hasHamburger {
+      padding-inline-start: var(--spacing-12);
+    }
+  }
+
+  .backLink {
+    display: inline-flex;
+    align-items: center;
+    min-height: var(--spacing-24);
+  }
+
+  .text {
+    padding-block-end: var(--spacing-1);
+    border-bottom: var(--spacing-1) solid currentcolor;
+  }
+}

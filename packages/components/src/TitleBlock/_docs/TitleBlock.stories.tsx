@@ -611,6 +611,91 @@ export const StickerSheetBreadcrumbs: Story = {
   ),
 }
 
+export const WithBackLink: Story = {
+  parameters: {
+    docs: {
+      canvas: {
+        sourceState: 'shown',
+      },
+    },
+    viewport: viewports,
+    chromatic: chromaticViewports,
+  },
+  args: {
+    variant: 'light',
+    title: 'Increase team engagement',
+    breadcrumb: undefined,
+    handleHamburgerClick: undefined,
+    navigationTabs: undefined,
+    backLink: { text: 'Your goals', href: '#' },
+  },
+  play: async ({ canvasElement }) => {
+    const canvas = within(canvasElement)
+    const backLink = canvas.getByRole('link', { name: 'Your goals' })
+    await expect(backLink).toHaveAttribute('href', '#')
+    const heading = canvas.getByRole('heading', { level: 1 })
+    await expect(backLink.compareDocumentPosition(heading)).toBe(Node.DOCUMENT_POSITION_FOLLOWING)
+  },
+}
+
+export const StickerSheetBackLink: Story = {
+  name: 'Sticker Sheet (Back link)',
+  parameters: {
+    viewport: viewports,
+    chromatic: chromaticViewports,
+  },
+  render: () => (
+    <StickerSheet title="Back link">
+      {(['light', undefined, 'admin', 'education'] as const).map((variant) => (
+        <StickerSheet.Row key={variant ?? 'default'} header={variant ?? 'default'}>
+          <TitleBlock
+            title="Increase team engagement"
+            variant={variant}
+            backLink={{ text: 'Your goals', href: '#' }}
+            primaryAction={{ label: 'Edit goal', href: '#' }}
+            collapseNavigationAreaWhenPossible
+          />
+        </StickerSheet.Row>
+      ))}
+      <StickerSheet.Row header="With avatar and subtitle">
+        <TitleBlock
+          title="Increase team engagement"
+          variant="light"
+          subtitle="Due July 8, 2030"
+          avatar={{ avatarSrc: assetUrl('site/empty-state.png'), fullName: 'Blanca Wheeler' }}
+          backLink={{ text: 'Your goals', href: '#' }}
+          collapseNavigationAreaWhenPossible
+        />
+      </StickerSheet.Row>
+      <StickerSheet.Row header="With hamburger">
+        <TitleBlock
+          title="Increase team engagement"
+          variant="light"
+          backLink={{ text: 'Your goals', href: '#' }}
+          handleHamburgerClick={() => undefined}
+          collapseNavigationAreaWhenPossible
+        />
+      </StickerSheet.Row>
+      {(['hover', 'focus'] as const).map((state) => (
+        <StickerSheet.Row key={state} header={state}>
+          <TitleBlock
+            title="Increase team engagement"
+            variant="light"
+            backLink={{ text: 'Your goals', href: '#' }}
+            backLinkAutomationId={`TitleBlock__BackLink--${state}`}
+            collapseNavigationAreaWhenPossible
+          />
+        </StickerSheet.Row>
+      ))}
+    </StickerSheet>
+  ),
+  play: ({ canvasElement }) => {
+    const canvas = within(canvasElement)
+    canvas.getByTestId('TitleBlock__BackLink--hover').setAttribute('data-hovered', 'true')
+    canvas.getByTestId('TitleBlock__BackLink--focus').setAttribute('data-focus-visible', 'true')
+  },
+}
+
 export const StickerSheetSurveyStatus: Story = {
   name: 'Sticker Sheet (Survey Status)',
   render: () => (
