@@ -43,6 +43,82 @@
           "store_path": "/nix/store/b71pp6v8i9v6cjv6d3qnhbsb29p73bcz-nodejs-24.22.3"
         }
       }
+    },
+    "prek@0.5.11": {
+      "last_modified": "2026-12-03T14:10:04Z",
+      "resolved": "github:NixOS/nixpkgs/9166c1c574e359658c018c4a8a852ded7e553a18#prek",
+      "source": "devbox-search",
+      "version": "0.5.11",
+      "systems": {
+        "aarch64-darwin": {
+          "outputs": [
+            {
+              "name": "out",
+              "path": "/nix/store/4lzq132f3qnvrh325s4bjm0k13mmqnp2-prek-0.5.11",
+              "default": true
+            }
+          ],
+          "store_path": "/nix/store/4lzq132f3qnvrh325s4bjm0k13mmqnp2-prek-0.5.11"
+        },
+        "aarch64-linux": {
+          "outputs": [
+            {
+              "name": "out",
+              "path": "/nix/store/v0i9vyvjw2ic9hr9ly500nji0jxcp1rp-prek-0.5.11",
+              "default": true
+            }
+          ],
+          "store_path": "/nix/store/v0i9vyvjw2ic9hr9ly500nji0jxcp1rp-prek-0.5.11"
+        },
+        "x86_64-linux": {
+          "outputs": [
+            {
+              "name": "out",
+              "path": "/nix/store/xdyz7rgsxfc1n4izdj5vg3fwljih6338-prek-0.5.11",
+              "default": true
+            }
+          ],
+          "store_path": "/nix/store/xdyz7rgsxfc1n4izdj5vg3fwljih6338-prek-0.5.11"
+        }
+      }
+    },
+    "trufflehog@3.100.0": {
+      "last_modified": "2026-11-23T13:34:36Z",
+      "resolved": "github:NixOS/nixpkgs/332be32d7d0c4a8958a51915e145e99171b16107#trufflehog",
+      "source": "devbox-search",
+      "version": "3.100.0",
+      "systems": {
+        "aarch64-darwin": {
+          "outputs": [
+            {
+              "name": "out",
+              "path": "/nix/store/lmkqwgvl40nz19ap8gnz7j0ryq3f8hkk-trufflehog-3.100.0",
+              "default": true
+            }
+          ],
+          "store_path": "/nix/store/lmkqwgvl40nz19ap8gnz7j0ryq3f8hkk-trufflehog-3.100.0"
+        },
+        "aarch64-linux": {
+          "outputs": [
+            {
+              "name": "out",
+              "path": "/nix/store/wrzc768s406q14dzsrby1hp4zd9w1vvw-trufflehog-3.100.0",
+              "default": true
+            }
+          ],
+          "store_path": "/nix/store/wrzc768s406q14dzsrby1hp4zd9w1vvw-trufflehog-3.100.0"
+        },
+        "x86_64-linux": {
+          "outputs": [
+            {
+              "name": "out",
+              "path": "/nix/store/rhvq5yymb9k4xc3s2mlbpkj0dsfgdryz-trufflehog-3.100.0",
+              "default": true
+            }
+          ],
+          "store_path": "/nix/store/rhvq5yymb9k4xc3s2mlbpkj0dsfgdryz-trufflehog-3.100.0"
+        }
+      }
     }
   }
 }
