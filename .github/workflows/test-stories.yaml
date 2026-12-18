@@ -12,7 +12,7 @@ on:
   # because its token does not have permission to. This is a hack
   # to allow one of us to trigger GitHub actions for a changesets PR
   # by enabling automerge on the PR.
-  pull_request_target:
+  pull_request:
     types:
       - auto_merge_enabled
     branches:
