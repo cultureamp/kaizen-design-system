@@ -376,8 +376,8 @@ importers:
         specifier: ^1.44.3
         version: 1.44.3
       react-animate-height:
-        specifier: ^3.2.4
-        version: 3.2.4(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+        specifier: ^3.3.0
+        version: 3.3.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       react-aria:
         specifier: ^3.41.1
         version: 3.41.1(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
@@ -9290,8 +9290,8 @@ packages:
   randomfill@1.0.4:
     resolution: {integrity: sha512-87lcbR8+MhcWcUiQ+9e+Rwx8MyR2P7qnt15ynUlbm3TU/fjbgz4GsvfSUDTemtCCtVCqb4ZcEFlyPNTh9bBTLw==}
 
-  react-animate-height@3.2.4:
-    resolution: {integrity: sha512-wcT37yHsFWDx8DmNFMy0AqSrYgNPGAtU9dyEqwIq3kSUXW03DWSi5WqbhlOALvMXcowal8JWUJRXij6TexilGQ==}
+  react-animate-height@3.3.0:
+    resolution: {integrity: sha512-+Rds4BrfXB/RjHLmMsfE6xwaTkz0BZf/cpc3HHC+zD9af+awjyZCS14aRrYpQDjOYQlSMzejozuy/fNrIu9V/g==}
     engines: {node: '>= 20.0.0'}
     peerDependencies:
       react: '>=16.8.0'
@@ -21441,7 +21441,7 @@ snapshots:
       randombytes: 2.1.0
       safe-buffer: 5.2.1
 
-  react-animate-height@3.2.4(react-dom@19.3.1(react@19.3.1))(react@19.3.1):
+  react-animate-height@3.3.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1):
     dependencies:
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
