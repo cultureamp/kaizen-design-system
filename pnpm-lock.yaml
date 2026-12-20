@@ -416,8 +416,8 @@ importers:
         specifier: 13.3.0
         version: 13.3.0(@cultureamp/next-head-hook@1.1.11(next@15.2.5(@babel/core@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(sass@1.79.6)))(next@15.2.5(@babel/core@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(sass@1.79.6))(react@19.3.1)(typescript@5.9.3)
       '@cultureamp/i18n-react-intl':
-        specifier: ^4.6.7
-        version: 4.6.7(@cultureamp/frontend-apis@13.3.0(@cultureamp/next-head-hook@1.1.11(next@15.2.5(@babel/core@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(sass@1.79.6)))(next@15.2.5(@babel/core@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(sass@1.79.6))(react@19.3.1)(typescript@5.9.3))(encoding@0.1.13)(eslint@9.39.5(jiti@1.21.7))(next@15.2.5(@babel/core@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(sass@1.79.6))(react@19.3.1)(ts-jest@29.2.4(@babel/core@7.29.7)(@jest/transform@29.7.0)(@jest/types@29.6.3)(babel-jest@29.7.0(@babel/core@7.29.7))(esbuild@0.28.0)(jest@30.2.0(@types/node@22.20.8)(esbuild-register@3.6.0(esbuild@0.28.0))(ts-node@10.9.2(@swc/core@1.7.10(@swc/helpers@0.5.15))(@types/node@22.20.8)(typescript@5.9.3)))(typescript@5.9.3))(typescript@5.9.3)
+        specifier: ^4.6.8
+        version: 4.6.8(@cultureamp/frontend-apis@13.3.0(@cultureamp/next-head-hook@1.1.11(next@15.2.5(@babel/core@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(sass@1.79.6)))(next@15.2.5(@babel/core@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(sass@1.79.6))(react@19.3.1)(typescript@5.9.3))(encoding@0.1.13)(eslint@9.39.5(jiti@1.21.7))(next@15.2.5(@babel/core@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(sass@1.79.6))(react@19.3.1)(ts-jest@29.2.4(@babel/core@7.29.7)(@jest/transform@29.7.0)(@jest/types@29.6.3)(babel-jest@29.7.0(@babel/core@7.29.7))(esbuild@0.28.0)(jest@30.2.0(@types/node@22.20.8)(esbuild-register@3.6.0(esbuild@0.28.0))(ts-node@10.9.2(@swc/core@1.7.10(@swc/helpers@0.5.15))(@types/node@22.20.8)(typescript@5.9.3)))(typescript@5.9.3))(typescript@5.9.3)
       '@cultureamp/package-bundler':
         specifier: ^4.1.1
         version: 4.1.1(@babel/core@7.29.7)(@types/babel__core@7.20.5)(postcss-preset-env@11.6.3(postcss@8.5.35))(postcss@8.5.35)(rollup@4.70.2)(tslib@2.9.1)(typescript@5.9.3)
@@ -1762,8 +1762,8 @@ packages:
   '@cultureamp/frontend-env@2.1.7':
     resolution: {integrity: sha512-eA+6m6XEmnCME1AtN/pQ78N+sR+yDXf2UcMCHqqZaK5yTyRuWs2Xu08kzPtPJgRUXAH+nEFb5Ql2wfbIforI3g==, tarball: https://npm.pkg.github.com/download/@cultureamp/frontend-env/2.1.7/3b63bf6ce63e41f587395aa8fb9fbf3ac64a49be}
 
-  '@cultureamp/i18n-react-intl@4.6.7':
-    resolution: {integrity: sha512-1QfyrCuE7c2Y/eDzWAiG9IzMrTXtD8hHOxjk5GH2RxumxWEsbLtbS3iBWQ0qMQCfX0Ees64oNo68ZAKs0S6xZg==, tarball: https://npm.pkg.github.com/download/@cultureamp/i18n-react-intl/4.6.7/d125a59341e829adfef59b15c1542a276a8cc740}
+  '@cultureamp/i18n-react-intl@4.6.8':
+    resolution: {integrity: sha512-S+AglWJAOcR1NTOMEkdpW7mdCMjFOElbAn1i98QiehE6fyrarUI1AccCdVIR8snJM28zQnt+A6ffcGscJXIDNQ==, tarball: https://npm.pkg.github.com/download/@cultureamp/i18n-react-intl/4.6.8/0c82377df0add517a35e7e7835da5f89987be49e}
     hasBin: true
     peerDependencies:
       '@cultureamp/frontend-apis': '>=14 || ~0.0.0'
@@ -1795,8 +1795,17 @@ packages:
   '@dual-bundle/import-meta-resolve@4.2.1':
     resolution: {integrity: sha512-id+7YRUgoUX6CgV0DtuhirQWodeeA7Lf4i2x71JS/vtA5pRb/hIGWlw+G6MeXvsM+MXrz0VAydTGElX1rAfgPg==}
 
+  '@emnapi/core@2.0.0-beta.6':
+    resolution: {integrity: sha512-gy6sVz/5Zd8ng/46NqnYvef/vGK36Xl4u42VikNBXC2w+T2ISp8x2yRG7yhSEMKTAlAcih3wv4CttlRV8Mg3LA==}
+
   '@emnapi/runtime@1.11.3':
     resolution: {integrity: sha512-Xz4Tpyki7XyrpbUK1jR1AhdAdaXyhhY4lZ3neLodmhpuWfy2PAQN5B46sAiU4liOXGLkHypn/qU+jvfWSCYYLA==}
+
+  '@emnapi/runtime@2.0.0-beta.6':
+    resolution: {integrity: sha512-V2j0kebemt51/qkCE7vG9O+XERr8PGKExGEV1JiaCyF/l03+8hAD22gxZkb1YfOQmfcJnrg2WresbRIx3M+TiA==}
+
+  '@emnapi/wasi-threads@2.3.0':
+    resolution: {integrity: sha512-fROxOJj+d7zgWn3oX53EV7ivZoHXQh6JxmtKKp5WmbiymusFC9aZSEujS1LjHHgxxCwxLhGn2Mtb+KknBq1ICw==}
 
   '@emotion/babel-plugin@11.11.0':
     resolution: {integrity: sha512-m4HEDZleaaCH+XgDDsPF15Ht6wTLsgDTeR3WYj9Q/k76JtWhrJjcP4+/XlG8LGT/Rol9qUfOIztXeA84ATpqPQ==}
@@ -2244,77 +2253,59 @@ packages:
       vue:
         optional: true
 
-  '@formatjs/cli-native-darwin-arm64@1.1.35':
-    resolution: {integrity: sha512-5LsfDEA2db9S5DWQSA0XfXlBTWE1yRAokbAjrDMNUg8Hl5PFKz2MTULxeU0bOBoSmA8YFnJKKCSuccXS46vD9Q==}
+  '@formatjs/cli-native-darwin-arm64@1.1.47':
+    resolution: {integrity: sha512-v1xFn/2BmWZPwr5W3xkb+Zr5aci1vs7j6hcSpL4llIu+XODas/1smtjE1xNV/LxlmEccVTUGrz98JUGWt2bufQ==}
     cpu: [arm64]
     os: [darwin]
 
-  '@formatjs/cli-native-darwin-x64@1.1.3':
-    resolution: {integrity: sha512-ijBI5Sqiz0XdR+79xwzn9TpwEHu7+UUKdSoPDKo3Q/EhAXHIjrT4demEcajlpmANjEuJNM7gNksG5lVa8sgKwg==}
+  '@formatjs/cli-native-darwin-x64@1.1.15':
+    resolution: {integrity: sha512-rKtFBmp6RRwx8tlkVnG/ZEXm0iQU/ocGeIQprlQFifbOpr2ggozfTd6bMSOUKMOLm4TTv5gNWw8aysfoRRW7XQ==}
     cpu: [x64]
     os: [darwin]
 
-  '@formatjs/cli-native-linux-arm64-musl@1.0.33':
-    resolution: {integrity: sha512-H9dnSEQ6mVi5Rw4CmTIbUcyt0d0F6EU0GDKCb5FVsdS5h8Tx9zof4k+l836BGx1uG1Qrt6wG1hqJtZCnZQJX9w==}
+  '@formatjs/cli-native-freebsd-x64@1.1.8':
+    resolution: {integrity: sha512-iqwgRk6GJAlAfk+ra8pU5LmL5zZkntSCDK38QN+4DyCN++USXjY+igOwzikGEQbuxCZBWgrhwNp5PacVp2VyEQ==}
+    cpu: [x64]
+    os: [freebsd]
+
+  '@formatjs/cli-native-linux-arm64-musl@1.0.45':
+    resolution: {integrity: sha512-t2NVj3CunvESufirZ+H1058KrSsgcXPBvcvmWiKPBQE0RSjRl8/xRpc/h4SSp2ZrPqsJR8fZr4grFmJvrJl7fg==}
     cpu: [arm64]
     os: [linux]
     libc: [musl]
 
-  '@formatjs/cli-native-linux-arm64@1.2.35':
-    resolution: {integrity: sha512-AM6J7kGHw18IPb/Ev+gdfyIsPzRoMwpP8QauL2dWRFNvZqi41ZZDBOsZPyYa7sEeRMn9JA1QUI0bH8phr/s5FQ==}
+  '@formatjs/cli-native-linux-arm64@1.2.47':
+    resolution: {integrity: sha512-hEGo4hwWpDtCe6x3O1dpBYJZ1kK7sCAvDrNLra6buRNXm805Oa35uPUS2DALdbp5W2Uirw6JHG4HnvUmLWFAng==}
     cpu: [arm64]
     os: [linux]
     libc: [glibc]
 
-  '@formatjs/cli-native-linux-x64-musl@1.0.33':
-    resolution: {integrity: sha512-0+Om6i8/hQndb47zUxyQN24SALbUmHCLr4GoZBUK6CP1V7avGMJVDkXJtcTXvPOglj7pMl9rXwQsc7+Bn/taNA==}
+  '@formatjs/cli-native-linux-x64-musl@1.0.45':
+    resolution: {integrity: sha512-u7cEDdaaR0E0stfEEw9xKVGhDx3vP3IJ+YUlSuFUdv04bWZW0lsQlBitSWWLp1I9d8FzRqOgAd9Dd0881FBtjA==}
     cpu: [x64]
     os: [linux]
     libc: [musl]
 
-  '@formatjs/cli-native-linux-x64@1.1.35':
-    resolution: {integrity: sha512-6//Z1R/v/WwJRnK32nG+/Xf+5oVoOE6NRoFzKaUWBqdy996dRqvhYii+4hjXRmsH4BZBA2gj5ND5rpguydxEUA==}
+  '@formatjs/cli-native-linux-x64@1.1.47':
+    resolution: {integrity: sha512-Y43LrYEutE7lhbB9HBQbj9hIVeqA+Ox01BR+CpDunHQsT9E+BuJOEaAXbaLrYIEaoG9xEQUEXD/tKX/S5xvt+Q==}
     cpu: [x64]
     os: [linux]
     libc: [glibc]
 
-  '@formatjs/cli-native-win32-arm64@1.1.3':
-    resolution: {integrity: sha512-1LiQPmBArzvWEgHOQmC1ekgvYmjtc8fEyzbC3TDe+wTSuctHNlvVlxE5nsUDzX4Tk+7pa5wYTlBtBx3z/TxuXQ==}
+  '@formatjs/cli-native-win32-arm64@1.1.15':
+    resolution: {integrity: sha512-wc1oxjvV29/vCnQTdLq8NdSGBd8UxHF3RoM+40S0Trlgf8LNL/ZY33MarkZuee1aWeiUrNrgq/S0TFtsoSx1hA==}
     cpu: [arm64]
     os: [win32]
 
-  '@formatjs/cli-native-win32-x64@1.1.36':
-    resolution: {integrity: sha512-MoAZgFUACNWN2vFkwT9MVmElX+l/xbKub0vQ7nPFQQY7cfqD9HOG0lFPWxl/s7okB3+tJqTPHaMo15JjXBWI6g==}
+  '@formatjs/cli-native-win32-x64@1.1.48':
+    resolution: {integrity: sha512-UQYwwgRdff2UHvw6JXEQkz1eTj0cz0a0/E+31fyMQeDd+n8M9FYQNziDswWBE1BVFHOtoHU+n5v/Lez3lnZJhQ==}
     cpu: [x64]
     os: [win32]
 
-  '@formatjs/cli@6.19.0':
-    resolution: {integrity: sha512-DeOCW5Vnp50UUBxRvBb5M51KKPRIeIbR9v0CsGzxCEN5pmhG9yqRncgoUMChNy4oBP8vOURV3KQQXxsMjowzCg==}
+  '@formatjs/cli@6.24.0':
+    resolution: {integrity: sha512-Q8FoE0kaccJXWiKkMuXLiR9vrkjour6cM7ss3v7Ja6jPGNXGxREuGoKUg+EX+k9fSOnLH1WD7+buTF8eMO9wmw==}
     engines: {node: '>= 20.12.0'}
     hasBin: true
-    peerDependencies:
-      '@glimmer/env': '*'
-      '@glimmer/reference': '*'
-      '@glimmer/syntax': ^0.84.3 || ^0.95.0 || ^0.97.0
-      '@glimmer/validator': '*'
-      '@vue/compiler-core': '3'
-      content-tag: '4'
-      vue: '3'
-    peerDependenciesMeta:
-      '@glimmer/env':
-        optional: true
-      '@glimmer/reference':
-        optional: true
-      '@glimmer/syntax':
-        optional: true
-      '@glimmer/validator':
-        optional: true
-      '@vue/compiler-core':
-        optional: true
-      content-tag:
-        optional: true
-      vue:
-        optional: true
 
   '@formatjs/ecma402-abstract@2.2.4':
     resolution: {integrity: sha512-lFyiQDVvSbQOpU+WFd//ILolGj4UgA/qXrKeZxdV14uKiAUiPAtX6XAn7WBCRi7Mx6I7EybM9E5yYn4BIpZWYg==}
@@ -7565,9 +7556,6 @@ packages:
     resolution: {integrity: sha512-ZNOIIGMzqCGcHQEA2Q4rIQQ3Df6gSIfne+X9Rly9Bc2y55KxAZu8iGv+n2pP0bLf0XAOctJZgeloC54hWzCahQ==}
     engines: {node: '>=16'}
 
-  just-performance-es6-compat@4.3.2:
-    resolution: {integrity: sha512-bNPuqRaV8PrqYVivdN8FsKi0rmXaQ0Y63oasFUQFJooJPH0r26LdfBAfoodhUQI6I6cek9yNo+tnGiF0R3pIHw==}
-
   keyv@4.5.4:
     resolution: {integrity: sha512-oxVHkHR/EJf2CNXnWxRLW6mg7JyCCUcG0DtEGmL2ctUo1PNTin1PUil+r/+4r5MpVgC/fn1kjsx7mjSujKqIpw==}
 
@@ -7690,9 +7678,6 @@ packages:
   lilconfig@3.1.3:
     resolution: {integrity: sha512-/vlFKAoH5Cgt3Ie+JLhRbwOsCQePABiU3tJ1egGvyQ+33R/vcwM2Zl2QR/LzjsBeItPt3oSVXapn+m4nQDvpzw==}
     engines: {node: '>=14'}
-
-  limiter-es6-compat@2.1.2:
-    resolution: {integrity: sha512-rAi6LCOubXfnojSePboCylTSJWi9m0hlnZJ6AYsBv0clRFr4PJAZd8DtDVhXSN5Ed5nXa6pULHu9sJxoxpWWww==}
 
   lines-and-columns@1.2.4:
     resolution: {integrity: sha512-7ylylesZQ/PV29jhEDl3Ufjo6ZX7gCqJr5F7PKrqc93v7fzSymt1BpwEU8nAUXs8qzzvqhbjhK5QZg6Mt/HkBg==}
@@ -12292,12 +12277,12 @@ snapshots:
       - '@chromatic-com/cypress'
       - '@chromatic-com/playwright'
 
-  '@cultureamp/i18n-react-intl@4.6.7(@cultureamp/frontend-apis@13.3.0(@cultureamp/next-head-hook@1.1.11(next@15.2.5(@babel/core@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(sass@1.79.6)))(next@15.2.5(@babel/core@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(sass@1.79.6))(react@19.3.1)(typescript@5.9.3))(encoding@0.1.13)(eslint@9.39.5(jiti@1.21.7))(next@15.2.5(@babel/core@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(sass@1.79.6))(react@19.3.1)(ts-jest@29.2.4(@babel/core@7.29.7)(@jest/transform@29.7.0)(@jest/types@29.6.3)(babel-jest@29.7.0(@babel/core@7.29.7))(esbuild@0.28.0)(jest@30.2.0(@types/node@22.20.8)(esbuild-register@3.6.0(esbuild@0.28.0))(ts-node@10.9.2(@swc/core@1.7.10(@swc/helpers@0.5.15))(@types/node@22.20.8)(typescript@5.9.3)))(typescript@5.9.3))(typescript@5.9.3)':
+  '@cultureamp/i18n-react-intl@4.6.8(@cultureamp/frontend-apis@13.3.0(@cultureamp/next-head-hook@1.1.11(next@15.2.5(@babel/core@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(sass@1.79.6)))(next@15.2.5(@babel/core@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(sass@1.79.6))(react@19.3.1)(typescript@5.9.3))(encoding@0.1.13)(eslint@9.39.5(jiti@1.21.7))(next@15.2.5(@babel/core@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(sass@1.79.6))(react@19.3.1)(ts-jest@29.2.4(@babel/core@7.29.7)(@jest/transform@29.7.0)(@jest/types@29.6.3)(babel-jest@29.7.0(@babel/core@7.29.7))(esbuild@0.28.0)(jest@30.2.0(@types/node@22.20.8)(esbuild-register@3.6.0(esbuild@0.28.0))(ts-node@10.9.2(@swc/core@1.7.10(@swc/helpers@0.5.15))(@types/node@22.20.8)(typescript@5.9.3)))(typescript@5.9.3))(typescript@5.9.3)':
     dependencies:
       '@calm/eslint-plugin-react-intl': 1.4.1
       '@cultureamp/frontend-apis': 13.3.0(@cultureamp/next-head-hook@1.1.11(next@15.2.5(@babel/core@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(sass@1.79.6)))(next@15.2.5(@babel/core@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(sass@1.79.6))(react@19.3.1)(typescript@5.9.3)
       '@cultureamp/frontend-env': 2.1.7
-      '@formatjs/cli': 6.19.0
+      '@formatjs/cli': 6.24.0
       '@formatjs/cli-lib': 6.6.6(ts-jest@29.2.4(@babel/core@7.29.7)(@jest/transform@29.7.0)(@jest/types@29.6.3)(babel-jest@29.7.0(@babel/core@7.29.7))(esbuild@0.28.0)(jest@30.2.0(@types/node@22.20.8)(esbuild-register@3.6.0(esbuild@0.28.0))(ts-node@10.9.2(@swc/core@1.7.10(@swc/helpers@0.5.15))(@types/node@22.20.8)(typescript@5.9.3)))(typescript@5.9.3))
       babel-plugin-formatjs: 10.5.41(ts-jest@29.2.4(@babel/core@7.29.7)(@jest/transform@29.7.0)(@jest/types@29.6.3)(babel-jest@29.7.0(@babel/core@7.29.7))(esbuild@0.28.0)(jest@30.2.0(@types/node@22.20.8)(esbuild-register@3.6.0(esbuild@0.28.0))(ts-node@10.9.2(@swc/core@1.7.10(@swc/helpers@0.5.15))(@types/node@22.20.8)(typescript@5.9.3)))(typescript@5.9.3))
       date-fns: 3.6.0
@@ -12308,7 +12293,6 @@ snapshots:
       intl-messageformat: 10.7.18
       isomorphic-resolve: 1.0.0
       json-stable-stringify: 1.3.0
-      limiter-es6-compat: 2.1.2
       next: 15.2.5(@babel/core@7.29.7)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(sass@1.79.6)
       react: 19.3.1
       react-intl: 7.1.14(react@19.3.1)(typescript@5.9.3)
@@ -12368,10 +12352,23 @@ snapshots:
 
   '@dual-bundle/import-meta-resolve@4.2.1': {}
 
+  '@emnapi/core@2.0.0-beta.6':
+    dependencies:
+      '@emnapi/wasi-threads': 2.3.0
+      tslib: 2.9.1
+
   '@emnapi/runtime@1.11.3':
     dependencies:
       tslib: 2.9.1
     optional: true
+
+  '@emnapi/runtime@2.0.0-beta.6':
+    dependencies:
+      tslib: 2.9.1
+
+  '@emnapi/wasi-threads@2.3.0':
+    dependencies:
+      tslib: 2.9.1
 
   '@emotion/babel-plugin@11.11.0':
     dependencies:
@@ -12686,40 +12683,47 @@ snapshots:
     transitivePeerDependencies:
       - ts-jest
 
-  '@formatjs/cli-native-darwin-arm64@1.1.35':
+  '@formatjs/cli-native-darwin-arm64@1.1.47':
     optional: true
 
-  '@formatjs/cli-native-darwin-x64@1.1.3':
+  '@formatjs/cli-native-darwin-x64@1.1.15':
     optional: true
 
-  '@formatjs/cli-native-linux-arm64-musl@1.0.33':
+  '@formatjs/cli-native-freebsd-x64@1.1.8':
     optional: true
 
-  '@formatjs/cli-native-linux-arm64@1.2.35':
+  '@formatjs/cli-native-linux-arm64-musl@1.0.45':
     optional: true
 
-  '@formatjs/cli-native-linux-x64-musl@1.0.33':
+  '@formatjs/cli-native-linux-arm64@1.2.47':
     optional: true
 
-  '@formatjs/cli-native-linux-x64@1.1.35':
+  '@formatjs/cli-native-linux-x64-musl@1.0.45':
     optional: true
 
-  '@formatjs/cli-native-win32-arm64@1.1.3':
+  '@formatjs/cli-native-linux-x64@1.1.47':
     optional: true
 
-  '@formatjs/cli-native-win32-x64@1.1.36':
+  '@formatjs/cli-native-win32-arm64@1.1.15':
     optional: true
 
-  '@formatjs/cli@6.19.0':
+  '@formatjs/cli-native-win32-x64@1.1.48':
+    optional: true
+
+  '@formatjs/cli@6.24.0':
+    dependencies:
+      '@emnapi/core': 2.0.0-beta.6
+      '@emnapi/runtime': 2.0.0-beta.6
     optionalDependencies:
-      '@formatjs/cli-native-darwin-arm64': 1.1.35
-      '@formatjs/cli-native-darwin-x64': 1.1.3
-      '@formatjs/cli-native-linux-arm64': 1.2.35
-      '@formatjs/cli-native-linux-arm64-musl': 1.0.33
-      '@formatjs/cli-native-linux-x64': 1.1.35
-      '@formatjs/cli-native-linux-x64-musl': 1.0.33
-      '@formatjs/cli-native-win32-arm64': 1.1.3
-      '@formatjs/cli-native-win32-x64': 1.1.36
+      '@formatjs/cli-native-darwin-arm64': 1.1.47
+      '@formatjs/cli-native-darwin-x64': 1.1.15
+      '@formatjs/cli-native-freebsd-x64': 1.1.8
+      '@formatjs/cli-native-linux-arm64': 1.2.47
+      '@formatjs/cli-native-linux-arm64-musl': 1.0.45
+      '@formatjs/cli-native-linux-x64': 1.1.47
+      '@formatjs/cli-native-linux-x64-musl': 1.0.45
+      '@formatjs/cli-native-win32-arm64': 1.1.15
+      '@formatjs/cli-native-win32-x64': 1.1.48
 
   '@formatjs/ecma402-abstract@2.2.4':
     dependencies:
@@ -19314,8 +19318,6 @@ snapshots:
       make-dir: 3.1.0
       xmlbuilder: 15.1.1
 
-  just-performance-es6-compat@4.3.2: {}
-
   keyv@4.5.4:
     dependencies:
       json-buffer: 3.0.1
@@ -19423,10 +19425,6 @@ snapshots:
     optional: true
 
   lilconfig@3.1.3: {}
-
-  limiter-es6-compat@2.1.2:
-    dependencies:
-      just-performance-es6-compat: 4.3.2
 
   lines-and-columns@1.2.4: {}
 
