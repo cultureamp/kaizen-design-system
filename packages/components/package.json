@@ -91,7 +91,7 @@
     "clean:dist": "rimraf 'dist'"
   },
   "dependencies": {
-    "@floating-ui/react-dom": "^2.1.9",
+    "@floating-ui/react-dom": "^2.1.10",
     "@headlessui/react": "^2.2.10",
     "@internationalized/date": "^3.9.0",
     "@popperjs/core": "^2.11.8",
