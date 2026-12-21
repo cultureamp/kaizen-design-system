@@ -24,6 +24,12 @@ export type TitleBlockProps = {
    */
   variant?: TitleBlockVariant
   breadcrumb?: TitleBlockBreadcrumbType
+  /**
+   * A link on its own row above the title that names the page it goes to,
+   * such as "Your goals". Client-side routing follows the `RouterProvider`
+   * from `react-aria-components`, as with `Link`.
+   */
+  backLink?: TitleBlockBackLinkType
   avatar?: JSX.Element | TitleBlockAvatarProps
   subtitle?: React.ReactNode
   sectionTitle?: string
@@ -54,6 +60,7 @@ export type TitleBlockProps = {
   titleAutomationId?: string
   breadcrumbAutomationId?: string
   breadcrumbTextAutomationId?: string
+  backLinkAutomationId?: string
   avatarAutomationId?: string
   subtitleAutomationId?: string
   sectionTitleAutomationId?: string
@@ -193,6 +200,11 @@ export type TitleBlockBreadcrumbType = {
    * It is up to you to reapply them to your custom component.
    */
   render?: (props: CustomBreadcrumbProps) => JSX.Element
+}
+
+export type TitleBlockBackLinkType = {
+  text: string
+  href: string
 }
 
 export type TitleBlockBreadcrumbProps = {
