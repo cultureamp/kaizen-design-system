@@ -1,0 +1,9 @@
+# Run by prek (https://prek.j178.dev), which devbox installs. `devbox run setup` installs the git hook.
+repos:
+  - repo: local
+    hooks:
+      - id: trufflehog
+        name: TruffleHog
+        entry: trufflehog git --branch HEAD --since-commit HEAD --results=verified,unknown --fail file://.
+        language: system
+        pass_filenames: false
