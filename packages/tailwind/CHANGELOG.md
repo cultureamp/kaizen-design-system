@@ -1,5 +1,12 @@
 # Change Log
 
+## 1.5.30
+
+### Patch Changes
+
+- Updated dependencies [[`a776e30`](https://github.com/cultureamp/kaizen-design-system/commit/a776e30fd0673d68591ed04ee80dfe9a6f78dd8e)]:
+  - @kaizen/design-tokens@11.0.28
+
 ## 1.5.29
 
 ### Patch Changes
