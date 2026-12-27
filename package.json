@@ -58,7 +58,7 @@
     "@types/node": "^22.20.8",
     "@types/react": "^18.3.32",
     "@types/react-dom": "^18.3.7",
-    "@vitest/eslint-plugin": "^1.6.28",
+    "@vitest/eslint-plugin": "^1.6.29",
     "chromatic": "^16.10.1",
     "eslint": "^9.39.5",
     "eslint-config-prettier": "^10.2.0",
